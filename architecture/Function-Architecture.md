@@ -1,3 +1,3 @@
 This is the test
 
-![SystemContextDiagram.drawio.svg](test.drawio.svg)
+![SystemContextDiagram.drawio.svg](SystemContextDiagram.drawio.svg)
