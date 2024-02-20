@@ -4,4 +4,4 @@ This is the test
 ![](architecture/SystemContextDiagram.drawio.svg)
 
 # System Context Level
-![](architecture/SystemContextDiagram.mmd)
+![](architecture/SystemContextDiagram_検査会社.drawio.svg)
