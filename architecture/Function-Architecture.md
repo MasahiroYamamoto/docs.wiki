@@ -1,3 +1,3 @@
 This is the test
 
-![](image/SystemContextDiagram.drawio.svg)
+![](architecture/SystemContextDiagram.drawio.svg)
