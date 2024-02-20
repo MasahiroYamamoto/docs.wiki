@@ -1,4 +1,4 @@
-<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="401px" height="211px" viewBox="-0.5 -0.5 401 211" content="&lt;mxfile&gt;&lt;diagram id=&quot;16FbM9uaCvpuq5iOC6ie&quot; name=&quot;Page-1&quot;&gt;zVXBUoMwEP2aXB0gtMWrba0XTz2oxwxZgZlAmDQU8OsNZVOIFKeOM9ZT9r1skt2XFyB0nTc7xcr0WXIQJPB4Q+iGBIEfrAIzdEzbM+F92BOJyjgmDcQ++wAkPWSrjMPBSdRSCp2VLhnLooBYOxxTStZu2rsU7qklS2BC7GMmpuxLxnXas9HCG/gnyJLUnux7OJMzm4zEIWVc1iOKbgldKyl1H+XNGkQnntWlX/c4M3suTEGhr1mwwjJ0a3sDblpFWMjCDA+pzoVBvgnNtqp9NcC7W1j41kELNo2DWkTTurDUg6xUjEejKzRTCWAW7amuqNEy7GUHMgdziklQIJjOju79MLzm5Jw3KGECFOOyMFjLkYkKNyVbSiKfRJeCryIqWRUcOIpWp5mGfclOfdbmSbiazmpzBKWh+bZvOxuin/BBWSfWgzt9a7l05Myl93uloh9a6Cor0KkVwltZgc5aIbwQ/DcrBN4feiGclWp5Ibi1VGHwd1IZOHzVT3OjfyPdfgI=&lt;/diagram&gt;&lt;/mxfile&gt;">
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="401px" height="211px" viewBox="-0.5 -0.5 401 211" content="&lt;mxfile&gt;&lt;diagram id=&quot;16FbM9uaCvpuq5iOC6ie&quot; name=&quot;Page-1&quot;&gt;zVVNb6MwEP01vq7AJpQe80HaS085tD1a8RSQDM46JpD99R1gHIJIq65Wavfkec9jz/j5WWZiXbYPVh7yJ6NAMx6olokN4zy84xEOHXMemEUYD0RmC0VJI7Er/gCRAbF1oeA4SXTGaFccpuTeVBXs3YST1ppmmvZm9LTqQWYwI3Z7qefsc6FcPrDJIhj5Ryiy3FcOA5oppU8m4phLZZorSqRMrK0xbojKdg26E8/rMqzbfjB7acxC5b6y4I7acGd/NlB4VIKVqXBY5a7UiEIMcVt7fkEQ/Fp4+NpBDzbtBJ0JzfuiVo+mtnsqzekqpc2AssRAdU1dLaOzPIApAatgggUtXXGa3o+ka84ueaMSGJAYt4WhXk5S17QpS2O2vGf3W5YmLBFstWGpYAlnS94HyKw9syEmiT2z9UxIwVLMpLemrhQokrrJCwe7g+zVafAhTW/iQ0VPYB20n6rlZyNyoX+GBJvR06E3an7l5zj4d32TvzTelwwk5gaKfspAYm4gHmvsaiU7OS289Wz8u+7e+uoRK4wIo6wf094xSXQjoN2wD3lJ/98cxYNvtFR048kOYsU3gp+WKuLfJxXC8Uvp564+ZpG+Aw==&lt;/diagram&gt;&lt;/mxfile&gt;">
     <defs/>
     <g>
         <path d="M 60 60 L 60 143.63" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
@@ -10,13 +10,13 @@
                     <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 30px; margin-left: 1px;">
                         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
                             <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
-                                あああ
+                                機能アーキテクチャ
                             </div>
                         </div>
                     </div>
                 </foreignObject>
                 <text x="60" y="34" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px" text-anchor="middle">
-                    あああ
+                    機能アーキテクチャ
                 </text>
             </switch>
         </g>
@@ -29,7 +29,9 @@
                     <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 180px; margin-left: 1px;">
                         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
                             <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
-                                いいい
+                                <a href="Home">
+                                    いいい
+                                </a>
                             </div>
                         </div>
                     </div>
